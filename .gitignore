@@ -1,0 +1,6 @@
+# Scan reports produced by the script
+AI-Leftover-Scan-*.csv
+
+# OS junk
+.DS_Store
+Thumbs.db
